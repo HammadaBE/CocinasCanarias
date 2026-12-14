@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F5F5F7"/>
+  <circle cx="520" cy="310" r="130" fill="#007AFF" fill-opacity="0.06"/>
+
+  <!-- Technical Audit Tablet Frame -->
+  <rect x="78" y="42" width="484" height="316" rx="24" fill="#1D1D1F"/>
+  <rect x="92" y="56" width="456" height="288" rx="16" fill="#FFFFFF"/>
+
+  <!-- Top Bar -->
+  <rect x="116" y="76" width="160" height="12" rx="6" fill="#1D1D1F"/>
+  <rect x="116" y="96" width="108" height="8" rx="4" fill="#6E6E73" fill-opacity="0.5"/>
+  <rect x="424" y="76" width="100" height="28" rx="14" fill="#EBF4FF"/>
+  <rect x="442" y="86" width="64" height="8" rx="4" fill="#007AFF"/>
+
+  <!-- Progress Bar -->
+  <rect x="116" y="122" width="408" height="10" rx="5" fill="#F5F5F7"/>
+  <rect x="116" y="122" width="330" height="10" rx="5" fill="#007AFF"/>
+
+  <!-- Checklist Row 1: Preinstalaciones -->
+  <rect x="116" y="148" width="408" height="52" rx="12" fill="#F5F5F7"/>
+  <circle cx="144" cy="174" r="13" fill="#16A34A"/>
+  <path d="M138 174l4 4 8-8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="172" y="164" width="188" height="9" rx="4.5" fill="#1D1D1F"/>
+  <rect x="172" y="180" width="124" height="7" rx="3.5" fill="#6E6E73" fill-opacity="0.55"/>
+  <rect x="444" y="164" width="62" height="20" rx="10" fill="#DCFCE7"/>
+  <rect x="456" y="171" width="38" height="6" rx="3" fill="#16A34A"/>
+
+  <!-- Checklist Row 2: Nivelación y Encimera -->
+  <rect x="116" y="210" width="408" height="52" rx="12" fill="#F5F5F7"/>
+  <circle cx="144" cy="236" r="13" fill="#16A34A"/>
+  <path d="M138 236l4 4 8-8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="172" y="226" width="214" height="9" rx="4.5" fill="#1D1D1F"/>
+  <rect x="172" y="242" width="142" height="7" rx="3.5" fill="#6E6E73" fill-opacity="0.55"/>
+  <rect x="444" y="226" width="62" height="20" rx="10" fill="#DCFCE7"/>
+  <rect x="456" y="233" width="38" height="6" rx="3" fill="#16A34A"/>
+
+  <!-- Checklist Row 3: Acta de entrega digital -->
+  <rect x="116" y="272" width="408" height="52" rx="12" fill="#FFFFFF" stroke="#007AFF" stroke-width="1.8"/>
+  <circle cx="144" cy="298" r="13" fill="#007AFF"/>
+  <circle cx="144" cy="298" r="4" fill="#FFFFFF"/>
+  <rect x="172" y="288" width="166" height="9" rx="4.5" fill="#1D1D1F"/>
+  <rect x="172" y="304" width="112" height="7" rx="3.5" fill="#007AFF" fill-opacity="0.7"/>
+  <rect x="424" y="286" width="82" height="24" rx="12" fill="#007AFF"/>
+  <rect x="440" y="295" width="50" height="6" rx="3" fill="#FFFFFF"/>
+</svg>
